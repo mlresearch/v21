@@ -15,6 +15,7 @@ abstract: 'Modern grammar induction systems often employ curriculum learning str
   directed dependency accuracy on Section 23 (all sentences) of the Wall Street Journal
   corpus: more than 2% higher than previous published results for this task.'
 pdf: http://proceedings.mlr.press/v21/spitkovsky12a/spitkovsky12a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: spitkovsky12a
