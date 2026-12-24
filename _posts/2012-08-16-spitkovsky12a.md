@@ -27,6 +27,7 @@ lastpage: 194
 page: 189-194
 order: 189
 cycles: false
+bibtex_author: Spitkovsky, Valentin I. and Alshawi, Hiyan and Jurafsky, Daniel
 author:
 - given: Valentin I.
   family: Spitkovsky
